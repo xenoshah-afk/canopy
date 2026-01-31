@@ -1,0 +1,7 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    cout << "Hello, this is C++ running in CMD!" << endl;
+    return 0;
+}
