@@ -1,0 +1,32 @@
+# 🚀 MyChain – Custom Layer-1 Blockchain
+
+MyChain is a **custom Layer-1 blockchain** built using the **Cosmos SDK** and **Tendermint consensus engine**.  
+It is designed to be **scalable, modular, and developer-friendly**, allowing easy customization of governance, staking, tokens, and smart modules.
+
+---
+
+## 📌 Key Features
+
+- Independent **Layer-1 blockchain**
+- Built with **Cosmos SDK**
+- **Tendermint BFT** consensus
+- Native token support
+- Fast block finality
+- Modular architecture
+- Validator-based security
+- Open-source & GitHub hosted
+
+---
+
+## 🧱 Blockchain Architecture
+
+- **Consensus:** Tendermint BFT  
+- **Language:** Go (Golang)  
+- **SDK:** Cosmos SDK  
+- **Network Type:** Proof of Stake (PoS)  
+- **Token Standard:** Native SDK coin  
+
+---
+
+## 📂 Project Structure
+
